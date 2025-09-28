@@ -52,8 +52,8 @@ function App() {
   }, [count]);
 
   return (
-    <>
-      <div className="relative overflow-hidden">
+    <div className="">
+      <div className="relative overflow-hidden md:hidden">
         <img
           src={stories[count].imageUrl}
           alt="title"
@@ -80,7 +80,29 @@ function App() {
           className="absolute h-full top-0 w-1/2 z-10 hover:bg-white hover:bg-opacity-10 transition-colors duration-200"
         ></button>
       </div>
-    </>
+      <div className="md:flex items-center justify-center min-h-screen bg-gradient-to-br from-purple-400 via-pink-500 to-red-500 md:block hidden">
+        <div className="text-center p-8 bg-white rounded-2xl shadow-2xl max-w-md mx-4">
+          <div className="text-6xl mb-4">📱</div>
+          <h2 className="text-2xl font-bold text-gray-800 mb-2">
+            Mobile View Required
+          </h2>
+          <p className="text-gray-600 mb-4">
+            Switch to mobile version to see the Instagram stories experience
+          </p>
+          <div className="flex justify-center space-x-2">
+            <div className="w-2 h-2 bg-pink-400 rounded-full animate-bounce"></div>
+            <div
+              className="w-2 h-2 bg-pink-400 rounded-full animate-bounce"
+              style={{ animationDelay: "0.1s" }}
+            ></div>
+            <div
+              className="w-2 h-2 bg-pink-400 rounded-full animate-bounce"
+              style={{ animationDelay: "0.2s" }}
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
   );
 }
 
