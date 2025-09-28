@@ -1,0 +1,54 @@
+{
+  "stories": [
+    {
+      "id": 1,
+      "imageUrl": "https://picsum.photos/400/700?random=1",
+      "title": "Mountain Adventure"
+    },
+    {
+      "id": 2,
+      "imageUrl": "https://picsum.photos/400/700?random=2",
+      "title": "City Lights"
+    },
+    {
+      "id": 3,
+      "imageUrl": "https://picsum.photos/400/700?random=3",
+      "title": "Beach Vibes"
+    },
+    {
+      "id": 4,
+      "imageUrl": "https://picsum.photos/400/700?random=4",
+      "title": "Forest Walk"
+    },
+    {
+      "id": 5,
+      "imageUrl": "https://picsum.photos/400/700?random=5",
+      "title": "Desert Sunset"
+    },
+    {
+      "id": 6,
+      "imageUrl": "https://picsum.photos/400/700?random=6",
+      "title": "Urban Art"
+    },
+    {
+      "id": 7,
+      "imageUrl": "https://picsum.photos/400/700?random=7",
+      "title": "Ocean Waves"
+    },
+    {
+      "id": 8,
+      "imageUrl": "https://picsum.photos/400/700?random=8",
+      "title": "Snow Peak"
+    },
+    {
+      "id": 9,
+      "imageUrl": "https://picsum.photos/400/700?random=9",
+      "title": "Garden Paradise"
+    },
+    {
+      "id": 10,
+      "imageUrl": "https://picsum.photos/400/700?random=10",
+      "title": "Night Sky"
+    }
+  ]
+}
